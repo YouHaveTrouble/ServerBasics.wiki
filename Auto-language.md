@@ -1,0 +1,3 @@
+Auto-language feature allows you to provide multiple translations for the plugin that, if enabled, will be served to players based on the language set in their client. To add translation you only need to know locale code of the language you want to add. All languages available within vanilla minecraft are listed [here](https://minecraft.fandom.com/wiki/Language).
+
+To add a translation name a file with locale code name and .yml extension, (for example `en_us.yml`) and put it into `lang` directory withing ServerBasics plugin folder.
