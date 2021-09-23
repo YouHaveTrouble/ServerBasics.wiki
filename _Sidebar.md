@@ -1,2 +1,2 @@
 **Commands**
-* [Gamemode](https://github.com/YouHaveTrouble/ServerBasics/wiki/Gamemode-command)
+* [Commands and permissions](https://github.com/YouHaveTrouble/ServerBasics/wiki/Commands-and-permissions)
