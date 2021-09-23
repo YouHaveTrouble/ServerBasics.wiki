@@ -2,8 +2,6 @@
 
 Display player's balance. Only available when Vault is installed and ServerBasics provides economy.
 
-#### Permissions
-
 `serverbasics.command.balance` for checking your own balance
 
 `serverbasics.command.balance.others` for checking other people's balance.
@@ -14,8 +12,6 @@ Display player's balance. Only available when Vault is installed and ServerBasic
 
 Display top balance ranking. Will not display players that have 0 money. Will only be available when Vault is installed and ServerBasics provides economy.
 
-#### Permissions
-
 `serverbasics.command.baltop` for displaying baltop.
 
 ***
@@ -23,8 +19,6 @@ Display top balance ranking. Will not display players that have 0 money. Will on
 ### /ban
 
 Ban player from the server. You can provide reason.
-
-#### Permissions
 
 `serverbasics.command.ban` for banning player from the server.
 
@@ -45,8 +39,6 @@ Edit warps.
 ### /feed
 
 Fill player's hunger meter.
-
-#### Permissions
 
 `serverbasics.command.feed` for feeding yourself.
 
@@ -72,8 +64,6 @@ Fix items.
 
 Let players fly.
 
-#### Permissions
-
 `serverbasics.command.fly` for toggling own fly mode.
 
 `serverbasics.command.fly.others` for toggling other players fly mode.
@@ -83,8 +73,6 @@ Let players fly.
 ### /gamemode
 
 Change player's gamemode.
-
-#### Permissions
 
 `serverbasics.command.gamemode.self.*` will grant all permissions for changing player's own gamemode.
 
@@ -112,8 +100,6 @@ Change player's gamemode.
 
 Sets item as a hat.
 
-#### Permissions
-
 `serverbasics.command.hat` for allowing player to use the command.
 
 `serverbasics.hat.equip` for equipping hat from survival inventory.
@@ -123,8 +109,6 @@ Sets item as a hat.
 ### /heal
 
 Heal players.
-
-#### Permissions
 
 `serverbasics.command.heal` for healing yourself.
 
@@ -136,8 +120,6 @@ Heal players.
 
 Change item's description.
 
-#### Permissions
-
 `serverbasics.command.itemlore` for changing the lore of held item.
 
 ***
@@ -145,8 +127,6 @@ Change item's description.
 ### /itemname
 
 Change item's name.
-
-#### Permissions
 
 `serverbasics.command.itemname` for changing the name of held item.
 
@@ -156,8 +136,6 @@ Change item's name.
 
 Kick players off the server. Can provide reason.
 
-#### Permissions
-
 `serverbasics.command.kick` for kicking the player.
 
 ***
@@ -165,8 +143,6 @@ Kick players off the server. Can provide reason.
 ### /money
 
 Manage economy. Only available when Vault is installed and ServerBasics provides economy.
-
-#### Permissions
 
 `serverbasics.command.money.set` for setting the amount of money player has.
 
@@ -180,8 +156,6 @@ Manage economy. Only available when Vault is installed and ServerBasics provides
 
 Set player's display name.
 
-#### Permissions
-
 `serverbasics.command.nick` for command usage. Only allows for changing colors and formatting.
 
 `serverbasics.command.nick.change` for allowing player to change their name.
@@ -194,8 +168,6 @@ Set player's display name.
 
 ServerBasic's utility command.
 
-#### Permissions
-
 `serverbasics.command.serverbasics` for usage of version and debug subcommands.
 
 `serverbasics.command.serverbasics.reload` for usage of reload subcommands.
@@ -206,8 +178,6 @@ ServerBasic's utility command.
 
 Set spawn point for /spawn command.
 
-#### Permissions
-
 `serverbasics.command.setspawn` for setting the spawn or unsetting it.
 
 ***
@@ -216,8 +186,6 @@ Set spawn point for /spawn command.
 
 Set a warp location.
 
-#### Permissions
-
 `serverbasics.command.setwarp` for setting the warp's location
 
 ***
@@ -225,8 +193,6 @@ Set a warp location.
 ### /spawn
 
 Teleport to server spawn.
-
-#### Permissions
 
 `serverbasics.command.spawn` for usage of the command.
 
@@ -238,8 +204,6 @@ Teleport to server spawn.
 
 Teleport to player.
 
-#### Permissions
-
 `serverbasics.command.tpo` for teleporting to player/entity.
 
 `serverbasics.teleportoffline` for teleporting to players that are not online
@@ -250,8 +214,6 @@ Teleport to player.
 
 Teleport player to you.
 
-#### Permissions
-
 `serverbasics.command.tpohere` for teleporting player to you.
 
 `serverbasics.teleportoffline` for teleporting players that are not online
@@ -261,8 +223,6 @@ Teleport player to you.
 ### /warp
 
 Warp to the set warp location.
-
-#### Permissions
 
 `serverbasics.command.warp` for usage of warp command.
 
