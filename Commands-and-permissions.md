@@ -194,7 +194,7 @@ Set player's display name.
 
 ServerBasic's utility command.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.serverbasics` for usage of version and debug subcommands.
 
@@ -206,7 +206,7 @@ ServerBasic's utility command.
 
 Set spawn point for /spawn command.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.setspawn` for setting the spawn or unsetting it.
 
@@ -216,7 +216,7 @@ Set spawn point for /spawn command.
 
 Set a warp location.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.setwarp` for setting the warp's location
 
@@ -238,7 +238,7 @@ Teleport to server spawn.
 
 Teleport to player.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.tpo` for teleporting to player/entity.
 
@@ -250,7 +250,7 @@ Teleport to player.
 
 Teleport player to you.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.tpohere` for teleporting player to you.
 
@@ -262,7 +262,7 @@ Teleport player to you.
 
 Warp to the set warp location.
 
-### Permissions
+#### Permissions
 
 `serverbasics.command.warp` for usage of warp command.
 
