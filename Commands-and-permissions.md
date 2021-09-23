@@ -58,6 +58,8 @@ Fill player's hunger meter.
 
 Fix items.
 
+### Permissions
+
 `serverbasics.command.fix` for usage of command without arguments (fixes item in hand).
 
 `serverbasics.command.fix.hand` for usage of command with argument hand (fixes item in hand).
