@@ -13,7 +13,7 @@ spawn:
   # Should players always be teleported to spawn after joining the server
   players-always-join-spawn: false
 
-# Custom join and leave massages. You can change them in respective language files
+# Custom join and leave messages. You can change them in respective language files
 join-leave-messages:
 
   # Should join messages be entirely disabled
