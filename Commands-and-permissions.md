@@ -36,6 +36,14 @@ Edit warps.
 
 ***
 
+### /enchant
+
+Enchant item currently held by a player.
+
+`serverbasics.command.enchant.unsafe` for allowing enchanting without vanilla limits.
+
+***
+
 ### /feed
 
 Fill player's hunger meter.
